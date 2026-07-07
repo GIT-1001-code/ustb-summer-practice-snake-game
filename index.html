@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>贪吃蛇小游戏</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <section class="game-header">
+      <div>
+        <h1>贪吃蛇小游戏</h1>
+        <p>方向键或 WASD 控制移动，吃到食物得分。</p>
+      </div>
+      <div class="score-board">
+        <span>得分</span>
+        <strong id="score">0</strong>
+      </div>
+    </section>
+
+    <canvas id="game" width="480" height="480" aria-label="贪吃蛇游戏区域"></canvas>
+
+    <section class="controls">
+      <button id="startButton" type="button">开始游戏</button>
+      <button id="restartButton" type="button">重新开始</button>
+      <p id="status">点击开始游戏。</p>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
